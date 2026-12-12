@@ -146,7 +146,10 @@ AVERAGE(MediCare\_Healthcare\_Data\[SatisfactionScore])
 Avg Wait Time =
 AVERAGE(MediCare\_Healthcare\_Data\[WaitTimeMinutes])
 ```
+
 Note: Update the table and column names if they differ in your Power BI model.
+
+
 🛠️ Tools & Technologies
 Tool	Usage
 Microsoft Power BI	Dashboard development and visualization
@@ -154,6 +157,7 @@ Power Query	Data transformation and cleaning
 DAX	Calculations and analytical measures
 Microsoft Excel	Dataset preparation
 Git & GitHub	Version control and project documentation
+
 💡 Key Learnings
 Through these practical exercises, I gained hands-on experience in:
 Data importing and transformation.
@@ -166,6 +170,8 @@ Designing custom tooltip pages.
 Managing visual interactions.
 Building professional dashboard layouts.
 Presenting insights through data storytelling.
+
+
 📁 Project Structure
 ```text
 POWER\_BI-2026-Practice-Section/
@@ -184,8 +190,8 @@ POWER\_BI-2026-Practice-Section/
 │   └── Dashboard\_Screenshots/
 │
 └── README.md
-```
-Adjust the folder names to match your actual GitHub repository.
+
+
 🌟 Conclusion
 This 8-day practical journey helped me strengthen my Power BI fundamentals and gain practical experience in healthcare data analysis.
 From creating basic charts to developing an interactive Executive Dashboard, each task helped me improve my data visualization, analytical thinking, and dashboard development skills.
